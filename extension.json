@@ -11,7 +11,7 @@
 	"descriptionmsg": "headerfooter-desc",
 	"type": "other",
 	"requires": {
-		"MediaWiki": ">= 1.43.0"
+		"MediaWiki": ">= 1.47.0"
 	},
 	"AutoloadNamespaces": {
 		"MediaWiki\\Extension\\HeaderFooter\\": "src/"
