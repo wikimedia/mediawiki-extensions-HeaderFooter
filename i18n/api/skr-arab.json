@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-getheaderfooter-description": "کہیں صفحے دے حوالے وچ سرخی یا پائیے دی پارس تھئی پیداوار گھنو۔",
+	"apihelp-getheaderfooter-summary": "کہیں صفحے دے حوالے وچ سرخی یا پائیے دی پارس تھئی پیداوار گھنو۔",
+	"apihelp-getheaderfooter-param-contexttitle": "اوں صفحے دا عنوان جیندے وچ سرخی یا پائیہ رلایا ویندے۔",
+	"apihelp-getheaderfooter-param-messageid": "کیڑھی سرخی یا پائیہ منگیا ویندے (مثلاً ناں تھاں سرخی)",
+	"apihelp-getheaderfooter-example-1": "مکھ صفحے کیتے NS_MAIN پائیہ گھنو"
+}
